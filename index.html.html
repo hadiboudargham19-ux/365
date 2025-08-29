@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>365 Days of Us – Hadi & Maya</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #ffe3ec, #ffe6fa);
+      color: #333;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    h1 {
+      font-size: 2.8em;
+      color: #cc3366;
+    }
+    h2 {
+      color: #b3215d;
+      margin-top: 60px;
+      font-size: 2em;
+    }
+    p {
+      max-width: 800px;
+      margin: 0 auto 30px;
+      line-height: 1.7;
+      font-size: 1.1em;
+    }
+    .gallery-wide, .gallery-duo, .gallery-trio {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+      margin-bottom: 40px;
+    }
+    .gallery-wide .photo-card {
+      width: 15%;
+    }
+    .gallery-duo .photo-card {
+      width: 45%;
+    }
+    .gallery-trio .photo-card {
+      width: 30%;
+    }
+    .photo-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+    }
+    .photo-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .caption {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #444;
+    }
+    .countdown {
+      font-size: 1.6em;
+      margin: 20px 0;
+    }
+    footer {
+      margin-top: 80px;
+      font-style: italic;
+      color: #666;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+  <h1>💫 365 Days of Us 💫</h1>
+  <p><strong>Hadi & Mayooshti</strong></p>
+  <p>One year of smiles, late-night calls, and loving you more every single day.</p>
+
+  <h2>When It All Felt Real</h2>
+  <div class="gallery-wide">
+    <div class="photo-card">
+      <img src="1.jpg" alt="Wide Photo" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION --> One hangout is all it took....
+      </div>
+    </div>
+  </div>
+
+  <h2>Unforgettable Memories</h2>
+  <div class="gallery-duo">
+    <div class="photo-card">
+      <img src="2.jpg" alt="Photo 1" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION --> Pure love
+      </div>
+    </div>
+    <div class="photo-card">
+      <img src="3.jpg" alt="Photo 2" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION --> Highschool sweethearts
+      </div>
+    </div>
+  </div>
+
+  <h2>Letter for You, Maya</h2>
+  <p>Maya, we have known each other for so long and I'd like to show you how much I appreciate you, baby. So this is all for us — the best.
+    I love you so much and you have given me nothing but happiness and joy and just absolute care and affection.
+    You have not fallen short in making me feel like <em>me</em>, you know?
+    Sometimes I just don’t know how you have such a magical hold on me, but after dating for a full year, let’s try and explore it. ♥ so maya you have only been the best for me so let me try and be my best for you. i love you sweetheart</p>
+
+  <h2>More Beautiful Moments</h2>
+  <div class="gallery-trio">
+    <div class="photo-card">
+      <img src="4.jpg" alt="Photo 3" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION --> Unforgettable 
+
+      </div>
+    </div>
+    <div class="photo-card">
+      <img src="5.jpg" alt="Photo 4" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION - my favourite
+      </div>->
+    </div>
+    <div class="photo-card">
+      <img src="your-photo6.jpg" alt="Photo 5" />
+      <div class="caption">
+        <!-- ✏️ EDIT THIS CAPTION --> My favorite 
+      </div>
+    </div>
+  </div>
+
+  <h2>Time Together</h2>
+  <p class="countdown">📅 Since: August 4th, 2024</p>
+  <p class="countdown" id="daysTogether"></p>
+
+  <footer>
+    <p>“Our doors might have closed before, but they were never locked.”</p>
+  </footer>
+
+  <script>
+    const startDate = new Date("2024-08-04");
+    const today = new Date();
+    const diffTime = Math.abs(today - startDate);
+    const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+    document.getElementById("daysTogether").innerText = `❤️ We've been together for ${diffDays} days and counting.`;
+  </script>
+</body>
+</html>
